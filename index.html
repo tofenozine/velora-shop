@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA sculpt - Магазин премиальных материалов для маникюра</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Хедер VELORA -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <div class="logo-text">VELORA</div>
+                <div class="logo-subtext">sculpt</div>
+            </div>
+        </header>
+
+        <!-- Информация о пользователе -->
+        <div class="user-info" id="userInfo">
+            <i class="fas fa-user-circle"></i>
+            <span id="userName">Добро пожаловать в VELORA</span>
+        </div>
+
+        <!-- Приветствие -->
+        <section class="welcome">
+            <h2><i class="fas fa-crown"></i> Премиальные материалы для маникюра</h2>
+            <p>Гель-лаки и масла высшего качества для профессионалов и ценителей</p>
+        </section>
+
+        <!-- Категории товаров -->
+        <section class="categories">
+            <button class="category active" data-category="all">Все товары</button>
+            <button class="category" data-category="gel">Гель-лаки</button>
+            <button class="category" data-category="oil">Масла</button>
+            <button class="category" data-category="sets">Наборы</button>
+            <button class="category" data-category="new">Новинки</button>
+        </section>
+
+        <!-- Товары -->
+        <section class="products-grid" id="productsGrid">
+            <!-- Товары загрузятся через JavaScript -->
+        </section>
+
+        <!-- Кнопка корзины -->
+        <button class="cart-btn" id="cartBtn">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <!-- Панель корзины -->
+        <div class="cart-panel" id="cartPanel">
+            <div class="cart-header">
+                <h3><i class="fas fa-shopping-bag"></i> Корзина VELORA</h3>
+                <button class="close-cart" id="closeCart">&times;</button>
+            </div>
+            
+            <div class="cart-items" id="cartItems">
+                <div class="empty-cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <p>Ваша корзина пуста</p>
+                </div>
+            </div>
+            
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Итого:</span>
+                    <span><span id="cartTotal">0</span> ₽</span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">
+                    <i class="fas fa-credit-card"></i> Оформить заказ
+                </button>
+            </div>
+        </div>
+
+        <!-- Футер -->
+        <footer class="footer">
+            <p>VELORA sculpt © 2026</p>
+            <p>Премиальные материалы для маникюра</p>
+            <p>Доставка по всей России • Онлайн-оплата</p>
+        </footer>
+    </div>
+
+    <!-- Уведомление -->
+    <div class="notification" id="notification"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
